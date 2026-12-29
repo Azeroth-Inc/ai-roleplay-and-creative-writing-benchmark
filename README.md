@@ -4,7 +4,7 @@ This repository holds the full description and methodology of the [LLM Roleplay 
 
 **[View the live leaderboard →](https://www.jenova.ai/llm-leaderboard)**
 
-This benchmark ranks LLMs by Elo rating, based on votes by real users in their own continuous, long-context roleplay worlds, with histories that can run to millions of tokens. Shown two anonymous replies, a user chooses the one their world continues with. Ratings reflect users’ judgment of how well each model orchestrates roleplay and simulated worlds: driving the world forward with compelling storylines, directing every character’s motives, words and actions, writing engaging prose and dialogue, and keeping everything consistent with the world’s own history, rules and logic. See the [methodology](#methodology) for how votes are collected and ratings are calculated.
+The LLM Roleplay & World Simulation Leaderboard ranks LLMs by Elo rating, based on votes by real users in their own continuous, long-context roleplay worlds, with histories that can run to millions of tokens. Shown two anonymous replies, a user chooses the one their world continues with. Ratings reflect users’ judgment of how well each model orchestrates roleplay and simulated worlds: driving the world forward with compelling storylines, directing every character’s motives, words and actions, writing engaging prose and dialogue, and keeping everything consistent with the world’s own history, rules and logic. See the [methodology](#methodology) for how votes are collected and ratings are calculated.
 
 ## Results
 
